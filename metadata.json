@@ -1,0 +1,8 @@
+{
+  "name": "Vanish Messenger",
+  "description": "A secure, aesthetic messenger with voice, images, and AI-generated branding.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
